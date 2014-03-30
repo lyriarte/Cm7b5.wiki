@@ -1,4 +1,3 @@
-
 ## Formal language theory
 
 * [Lexical analysis](http://en.wikipedia.org/wiki/Lexical_analysis)
@@ -13,3 +12,8 @@
 
 * [Linux Assembly HOWTO](http://www.tldp.org/HOWTO/html_single/Assembly-HOWTO/)
 * [Lex and YACC HOWTO](http://tldp.org/HOWTO/Lex-YACC-HOWTO.html)
+
+## ANSI C grammar
+
+* [Lex specification](http://www.lysator.liu.se/c/ANSI-C-grammar-l.html)
+* [Yacc grammar](http://www.lysator.liu.se/c/ANSI-C-grammar-y.html)
