@@ -1,0 +1,15 @@
+
+## Formal language theory
+
+* [Lexical analysis](http://en.wikipedia.org/wiki/Lexical_analysis)
+  * [Regular language](http://en.wikipedia.org/wiki/Regular_language)
+  * [Regular expression](http://en.wikipedia.org/wiki/Regular_expression)
+* [Syntax analysis](http://en.wikipedia.org/wiki/Syntax_analysis)
+  * [Context-free grammar](http://en.wikipedia.org/wiki/Context-free_grammar)
+  * [Recursive descent parser](http://en.wikipedia.org/wiki/Recursive_descent_parser)
+  * [LALR parser](http://en.wikipedia.org/wiki/LALR_parser)
+
+## HowTo
+
+* [Linux Assembly HOWTO](http://www.tldp.org/HOWTO/html_single/Assembly-HOWTO/)
+* [Lex and YACC HOWTO](http://tldp.org/HOWTO/Lex-YACC-HOWTO.html)
