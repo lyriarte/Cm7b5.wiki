@@ -6,6 +6,7 @@
 * [Syntax analysis](http://en.wikipedia.org/wiki/Syntax_analysis)
   * [Context-free grammar](http://en.wikipedia.org/wiki/Context-free_grammar)
   * [Recursive descent parser](http://en.wikipedia.org/wiki/Recursive_descent_parser)
+  * [Tail recursive parser](http://en.wikipedia.org/wiki/Tail_recursive_parser)
   * [LALR parser](http://en.wikipedia.org/wiki/LALR_parser)
 
 ## HowTo
