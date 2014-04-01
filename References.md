@@ -9,8 +9,9 @@
   * [Tail recursive parser](http://en.wikipedia.org/wiki/Tail_recursive_parser)
   * [LALR parser](http://en.wikipedia.org/wiki/LALR_parser)
 
-## HowTo
+## Guides and HowTo
 
+* [x86 Assembly Guide](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
 * [Linux Assembly HOWTO](http://www.tldp.org/HOWTO/html_single/Assembly-HOWTO/)
 * [Lex and YACC HOWTO](http://tldp.org/HOWTO/Lex-YACC-HOWTO.html)
 
