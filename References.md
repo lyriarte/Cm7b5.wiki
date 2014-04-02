@@ -12,6 +12,7 @@
 ## Guides and HowTo
 
 * [x86 Assembly Guide](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
+* [Yasm User Manual](http://www.tortall.net/projects/yasm/manual/html/manual.html)
 * [Linux Assembly HOWTO](http://www.tldp.org/HOWTO/html_single/Assembly-HOWTO/)
 * [Lex and YACC HOWTO](http://tldp.org/HOWTO/Lex-YACC-HOWTO.html)
 
