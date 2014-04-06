@@ -18,6 +18,7 @@ Translated as
 	echo "(123 - 5 * 4 - 3) / 4" | ./rpn
 
 Explicit parenthesis are needed to get a correct interpretation.
+
 	echo "((123 - 5 * 4) - 3) / 4" | ./rpn
 
 Supporting left recursion with a recursive parser is possible by building a parse tree and reparenting the nodes.
