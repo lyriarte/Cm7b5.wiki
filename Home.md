@@ -1,8 +1,8 @@
 Welcome to the Cm7b5 wiki!
 
 ## Compiler architecture
-### [Compiling toolchain](wiki/toolchain)
-### [Compiler components](wiki/components)
+### [Compiling toolchain](wiki/Compiling_toolchain)
+### [Compiler components](wiki/Compiler_components)
 
 ## Tutorial examples
 ### Tokenizer
