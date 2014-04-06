@@ -5,6 +5,7 @@ RPN, or postfix notation, is a mathematical notation where the operator follows 
 
 ### Bare-bones parser
 	git checkout simple_rpn
+	cat rpn.c
 
 Infix:
 
