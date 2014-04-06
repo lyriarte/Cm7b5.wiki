@@ -1,7 +1,23 @@
+## LL(1) grammar
+  * Read input from left to right
+  * Leftmost derivation
+
+	a + b + c
+
+Translated as
+	  +
+	 / \
+	a   +
+	   / \
+	  b   c
 
 ## Right-recursive expression calculator
-	git checkout rpn
+	git checkout recursive
 	git clean -f
 	make
 	echo "(123 - 5 * 4 - 3) / 4" | ./rpn
+
+Explicit parenthesis are needed to get a correct interpretation.
 	echo "((123 - 5 * 4) - 3) / 4" | ./rpn
+
+Supporting left recursion with a recursive parser is possible by building a parse tree and reparenting the nodes.
