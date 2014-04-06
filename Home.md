@@ -8,7 +8,7 @@ Welcome to the Cm7b5 wiki!
 ### Tokenizer
 	git checkout tokenizer
 ### RPN calculator
-	git checkout tokenizer
+	git checkout rpn
 ### Expression calculator (LL1)
 	git checkout recursive
 ### Expression calculator (LR)
