@@ -4,8 +4,11 @@ RPN, or postfix notation, is a mathematical notation where the operator follows 
   * Well fitted for stack-based machines.
 
 Infix:
+
 	(123 - 5 * 4 - 3) / 4
+
 Postfix:
+
 	123 5 4 * - 3 - 4 /
 
 ## Lex-based RPN calculator
