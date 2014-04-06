@@ -14,4 +14,7 @@ A String tokenizer is the part of a compiler that performs lexical analysis.
 	git clean -f
 	make
 	echo "123 * + 456 -" | ./tokenizer
+
+The parser outputs an error for the first non-recognised character.
+
 	echo "123 hello" | ./tokenizer
