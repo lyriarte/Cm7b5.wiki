@@ -1,0 +1,7 @@
+
+## Right-recursive expression calculator
+	git checkout rpn
+	git clean -f
+	make
+	echo "(123 - 5 * 4 - 3) / 4" | ./rpn
+	echo "((123 - 5 * 4) - 3) / 4" | ./rpn
