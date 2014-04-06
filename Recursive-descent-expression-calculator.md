@@ -2,6 +2,8 @@
   * Read input from left to right
   * Leftmost derivation
 
+Example expression:
+
 	a + b + c
 
 Parse tree:
