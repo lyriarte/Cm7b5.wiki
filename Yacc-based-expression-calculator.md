@@ -29,5 +29,4 @@ Parse tree:
 	git clean -f
 	make
 	cat y.output
-	export YYDEBUG=1
 	echo "2 * 3" | ./parser
