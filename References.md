@@ -1,4 +1,4 @@
-## Formal language theory
+## Formal languages and compilers
 
 * [Lexical analysis](http://en.wikipedia.org/wiki/Lexical_analysis)
   * [Regular language](http://en.wikipedia.org/wiki/Regular_language)
@@ -8,6 +8,9 @@
   * [Recursive descent parser](http://en.wikipedia.org/wiki/Recursive_descent_parser)
   * [Tail recursive parser](http://en.wikipedia.org/wiki/Tail_recursive_parser)
   * [LALR parser](http://en.wikipedia.org/wiki/LALR_parser)
+* [Compilers](http://en.wikipedia.org/wiki/History_of_compiler_construction)
+  * [One pass compiler](http://en.wikipedia.org/wiki/One-pass_compiler)
+  * [Multi pass compiler](http://en.wikipedia.org/wiki/Multi-pass_compiler)
 
 ## Guides and HowTo
 
