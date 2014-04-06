@@ -4,6 +4,7 @@
 
 	a + b + c
 
+Parse tree:
 
 	  +
 	 / \
