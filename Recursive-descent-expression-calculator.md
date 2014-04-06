@@ -2,6 +2,10 @@
   * Read input from left to right
   * Leftmost derivation
 
+### Bare-bones parser
+	git checkout simple_expression_parser_recursive
+	cat recursive.c
+
 Example expression:
 
 	a + b + c
