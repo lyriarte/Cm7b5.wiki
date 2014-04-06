@@ -4,7 +4,6 @@
 
 	a + b + c
 
-Translated as
 	  +
 	 / \
 	a   +
@@ -21,4 +20,4 @@ Explicit parenthesis are needed to get a correct interpretation.
 
 	echo "((123 - 5 * 4) - 3) / 4" | ./recursive
 
-Supporting left recursion with a recursive parser is possible by building a parse tree and reparenting the nodes.
+Supporting left recursion with a recursive parser is possible by building a parse tree and re-parenting the nodes.
