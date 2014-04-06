@@ -1,7 +1,12 @@
 ## Reverse Polish Notation
-RPN, or postfix notation, 
-  * Can be evaluated without parenthesis.
+RPN, or postfix notation, is a mathematical notation where the operator follows its operands.
+  * Can be evaluated without parenthesis as long as arity is fixed.
   * Well fitted for stack-based machines.
+
+Infix:
+	(123 - 5 * 4 - 3) / 4
+Postfix:
+	123 5 4 * - 3 - 4 /
 
 ## Lex-based RPN calculator
 	git checkout rpn
