@@ -3,6 +3,8 @@ RPN, or postfix notation, is a mathematical notation where the operator follows 
   * Can be evaluated without parenthesis as long as arity is fixed.
   * Well fitted for stack-based machines.
 
+	git checkout simple_rpn
+
 Infix:
 
 	(123 - 5 * 4 - 3) / 4
