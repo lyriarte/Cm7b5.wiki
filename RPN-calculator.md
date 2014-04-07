@@ -20,3 +20,5 @@ Postfix rpn equivalent:
 	git clean -f
 	make
 	echo "123 5 4 * - 3 - 4 /" | ./rpn
+
+Semantic errors may cause a stack underflow.
