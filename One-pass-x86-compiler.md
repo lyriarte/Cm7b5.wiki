@@ -11,6 +11,11 @@ A one pass compiler generates assembly "on the fly" code during the syntax analy
 	+---------------+-------+-------+
 	31              15       7      0
 
+### Register usage
+
+  * All purpose: EAX, EBX, ECX, EDX, ESI, EDI
+  * Stack base: EBP, pointer: ESP
+
 ## Compiling expressions
 
 Like for a RPN machine, the generated code pops the second operand, then the first operand, does the operation and pushes the result. The second operand is stored in register ebx. The first operand and the operation result are computed in eax then pushed on the stack.
