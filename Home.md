@@ -35,16 +35,16 @@ Welcome to the Cm7b5 wiki!
 
 ### Helper scripts
 
-* `cm7b5` compiler script
+`cm7b5` compiler script
 
-	target=$(basename $1 .c)
-	cat $1 | ./compiler > $target.asm
-	asm7b5 $target.asm
+	target=$(basename $1 .c) 
+	cat $1 | ./compiler > $target.asm 
+	asm7b5 $target.asm 
 
-* `asm7b5` assembler script
+`asm7b5` assembler script
 
-	target=$(basename $1 .asm)
-	yasm -f elf $target.asm
-	ld -s -o $target.bin $target.o
+	target=$(basename $1 .asm) 
+	yasm -f elf $target.asm 
+	ld -s -o $target.bin $target.o 
 
 ## [References](wiki/References)
