@@ -18,7 +18,7 @@ A one pass compiler generates assembly "on the fly" code during the syntax analy
 
 ### Example program
 
-Assembly code to [dump 32 bit](wiki/dump-32-bit) register in hex mode.
+Assembly code to [dump 32 bit](dump-32-bit) register in hex mode.
 
 
 
