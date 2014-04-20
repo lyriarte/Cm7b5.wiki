@@ -93,17 +93,17 @@ Generated assembly code:
 ### Calling convention
 
 	+-------------------------------+
-	|           variable 2          |
+	|           variable 2          | <--- EBP - 8
 	+-------------------------------+
-	|           variable 1          |
+	|           variable 1          | <--- EBP - 4
 	+-------------------------------+
-	|            saved EBP          |
+	|            saved EBP          | <--- EBP
 	+-------------------------------+
 	|         return address        |
 	+-------------------------------+
-	|           argument 1          |
+	|           argument 1          | <--- EBP + 8
 	+-------------------------------+
-	|           argument 2          |
+	|           argument 2          | <--- EBP + 12
 	+-------------------------------+
-	|           argument 3          |
+	|           argument 3          | <--- EBP + 16
 	+-------------------------------+
