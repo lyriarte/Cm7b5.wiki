@@ -33,4 +33,18 @@ Welcome to the Cm7b5 wiki!
 * [iterative fibonacci series](wiki/func_fib_iterative)
 * [recursive fibonacci series](wiki/func_fib_recursive)
 
+### Helper scripts
+
+* `cm7b5` compiler script
+
+	target=$(basename $1 .c)
+	cat $1 | ./compiler > $target.asm
+	asm7b5 $target.asm
+
+* `asm7b5` assembler script
+
+	target=$(basename $1 .asm)
+	yasm -f elf $target.asm
+	ld -s -o $target.bin $target.o
+
 ## [References](wiki/References)
