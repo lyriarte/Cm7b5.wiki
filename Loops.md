@@ -1,9 +1,7 @@
 	{
-	  int i;
-	  int max;
-	  max = 64;
-	  i = max;
-	  while (i) {
-	    i = i - 1;
-	  }
+		int i;
+		i = 0;
+		while (i < 10) {
+			i = i + 1;
+		}
 	}
