@@ -21,17 +21,17 @@ Welcome to the Cm7b5 wiki!
 ### Code blocs
 	git checkout code_bloc_compiler
 
-* [variable](wiki/bloc_vars)
-* [loop](wiki/bloc_loops)
-* [test](wiki/bloc_tests)
-* [fibonacci series](wiki/bloc_fib_iterative)
+* [Variables](wiki/Variables)
+* [Loops](wiki/Loops)
+* [Tests](wiki/Tests)
+* [Fibonacci series](wiki/fibonacci-series---code-bloc)
 
 ### C language subset
 	git checkout c_subset_compiler
 
 * [function arguments](wiki/func_args)
-* [iterative fibonacci series](wiki/func_fib_iterative)
-* [recursive fibonacci series](wiki/func_fib_recursive)
+* [iterative Fibonacci series](wiki/func_fib_iterative)
+* [recursive Fibonacci series](wiki/func_fib_recursive)
 
 ### Helper scripts
 
