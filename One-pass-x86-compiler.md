@@ -90,3 +90,7 @@ Generated assembly code:
 	v         v
 	Final:
 
+### Calling convention
+
+	+---------------+-------+-------+
+	|               |  AH   |  AL   |
