@@ -29,9 +29,9 @@ Welcome to the Cm7b5 wiki!
 ### C language subset
 	git checkout c_subset_compiler
 
-* [function arguments](wiki/func_args)
-* [iterative Fibonacci series](wiki/func_fib_iterative)
-* [recursive Fibonacci series](wiki/func_fib_recursive)
+* [function arguments](wiki/Function-arguments)
+* [iterative Fibonacci series](wiki/iterative-Fibonacci-series)
+* [recursive Fibonacci series](wiki/recursive-Fibonacci-series)
 
 ### Helper scripts
 
