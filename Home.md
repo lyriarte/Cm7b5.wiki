@@ -14,7 +14,7 @@ Welcome to the Cm7b5 wiki!
 ### [Expression calculator (LR)](Yacc-based-expression-calculator)
 	git checkout interpreter
 ### [x86 code generation (one pass)](One-pass-x86-compiler)
-	git checkout x86
+	git checkout c_subset_compiler
 
 
 ## [References](wiki/References)
