@@ -9,11 +9,11 @@ Welcome to the Cm7b5 wiki!
 	git checkout tokenizer
 ### [RPN calculator](wiki/RPN-calculator)
 	git checkout rpn
-### [Expression calculator (LL1)](Recursive-descent-expression-calculator)
+### [Expression calculator (LL1)](wiki/Recursive-descent-expression-calculator)
 	git checkout recursive
-### [Expression calculator (LR)](Yacc-based-expression-calculator)
+### [Expression calculator (LR)](wiki/Yacc-based-expression-calculator)
 	git checkout interpreter
-### [x86 code generation (one pass)](One-pass-x86-compiler)
+### [x86 code generation (one pass)](wiki/One-pass-x86-compiler)
 	git checkout c_subset_compiler
 
 ## Sample programs
